@@ -25,7 +25,7 @@ Most modern "PC cleaners" and uninstallers are overloaded with background servic
 ### Option 1: Download Portable Release (Recommended)
 
 1. Go to the **Releases** page.
-2. Download the latest `JustUninstallApps-v1.0.0.zip` archive.
+2. Download the latest `JustUninstallApps-v2.0.0.zip` archive.
 3. Extract the files (`JustUninstallApps.exe` and `app.ico`) and run `JustUninstallApps.exe` directly — no installation required.
 
 ### Option 2: Run from Python Source
@@ -57,7 +57,6 @@ JustUninstallApps has been tested and verified on **Windows 10**. While built fo
 > Because this is a free, independent open-source app without a paid Microsoft developer certificate, Windows may show a standard *"Windows protected your PC"* popup on the first run.
 >
 > * **Safe to run:** Click **More info** → **Run anyway** to open the app.
-> * **Verified Archive:** [View Clean VirusTotal Scan](https://www.virustotal.com/gui/file/036fccfdb65354c3dbb3480b9951924ecf33e633f9fde89540f26ad1f2747086)
 > * **100% Open Source:** You can inspect all the code right here in this repository or run `JustUninstallApps.py` directly with Python.
 
 ## License & Disclaimer
