@@ -7,18 +7,16 @@
 
 JustUninstallApps is a free, open-source Windows utility built by **IJUST-Apps**. to Just Uninstall Apps!
 
-Most modern "PC cleaners" and uninstallers are overloaded with background services, intrusive ads, popups, and heavy resource usage. JustUninstallApps takes the opposite approach: it launches fast, stays out of your way, and gives you only the tools you actually need to remove unwanted programs and keep your system tidy.
-
 - **No Bloatware**
-- **No Background Services or Telemetry**
+- **No Background Nonsense**
 - **No Ads or Subscriptions**
 
 ## Features
 
-- **Simple, Clean & Efficient:** Lightweight interface designed for speed and ease of use without unnecessary clutter.
-- **Complete Uninstall:** Remove installed applications cleanly and thoroughly without leaving broken entries behind.
-- **One-Click Junk Cleaner:** Dedicated **Clean Junk** button to clear out leftover temporary files and residual clutter quickly.
-- **Custom Themes (In Progress):** UI theme customization may be added in a future update.
+- **Clean & Efficient:** Just select as many apps as you want and Just Uninstall!. 
+- **Complete Uninstall:** purge selected applications! with all of it's folders registry even shortcuts ! 
+- **One-Click Junk Cleaner:** Dedicated **Clean Junk** button to clear out leftover temporary files. (make sure you close all other apps)
+- **Custom Themes:** Switch between available UI themes — good design shouldn't be a trade-off
 ![JustUninstallApps Themes](Themesv2.jpg)
 ## Getting Started
 
